@@ -32,7 +32,7 @@ async function startDiscordBot(token) {
     try {
       readyClient.user.setPresence({
         status: 'online',
-        activities: [{ name: 'VANDAL Store', type: 0 }]
+        activities: [{ name: 'Raw Store', type: 0 }]
       });
     } catch (error) {
       console.error('[VANDAL BOT] Presence update failed:', error.message);
