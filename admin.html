@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#090909">
-  <title>VANDAL Admin Dashboard</title>
+  <title>RAW EU 5X Admin Dashboard</title>
   <link rel="icon" href="https://cdn.discordapp.com/icons/1565095830560575508/a_4b5fa855aede16ba64fee789a3316fa3.webp?size=256&amp;animated=true">
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     *{box-sizing:border-box}
-    :root{color-scheme:dark;--red:#ed1834;--red2:#b70c27;--muted:#8b909a;--line:#28262b;--panel:#121214}
+    :root{color-scheme:dark;--red:#a020f0;--red2:#7200b8;--muted:#8b909a;--line:#28262b;--panel:#121214}
     body{margin:0;background:#090909;color:#f5f5f5;font-family:Inter,Arial,sans-serif}
     button,input,select,textarea{font:inherit}
     button{cursor:pointer}
@@ -20,8 +20,8 @@
     .nav-label{color:#636873;font-size:10px;font-weight:800;letter-spacing:1.8px;padding:10px 12px}
     .side-nav{display:grid;gap:5px}
     .side-nav button{display:flex;align-items:center;gap:12px;width:100%;padding:12px;border:1px solid transparent;border-radius:8px;background:transparent;color:#a8abb3;text-align:left;font-size:13px;font-weight:700}
-    .side-nav button:hover{background:#151214;color:#fff}
-    .side-nav button.selected{background:#211014;border-color:#54202b;color:#fff}
+    .side-nav button:hover{background:#17101f;color:#fff}
+    .side-nav button.selected{background:#21102b;border-color:#592078;color:#fff}
     .side-nav .icon{width:19px;text-align:center;color:var(--red);font-size:15px}
     .sidebar-bottom{margin-top:auto;border-top:1px solid #242226;padding:17px 12px 0;color:#7d828c;font-size:11px;line-height:1.6}
     .sidebar-bottom a{color:#c0c2c9;text-decoration:none}
@@ -65,12 +65,12 @@
     .field-wrap{display:flex;flex-direction:column;gap:7px}
     .field-wrap label{font-size:11px;color:#a4a7af;font-weight:700}
     .field{min-width:0;width:100%;background:#09090a;border:1px solid #353239;border-radius:7px;color:#f6f6f7;padding:12px 13px;font-size:12px;outline:none}
-    .field:focus{border-color:#a32438;box-shadow:0 0 0 2px #ed18341a}
+    .field:focus{border-color:#a020f0;box-shadow:0 0 0 2px #a020f01a}
     textarea.field{min-height:110px;resize:vertical}
     .button-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:14px}
-    .btn{min-height:40px;padding:0 16px;background:linear-gradient(120deg,#f21a39,#b70c27);border:0;border-radius:7px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.3px}
+    .btn{min-height:40px;padding:0 16px;background:linear-gradient(120deg,#c026ff,#7200b8);border:0;border-radius:7px;color:#fff;font-size:11px;font-weight:800;letter-spacing:.3px}
     .btn.secondary{background:#1b1a1d;border:1px solid #38353d;color:#e4e5e8}
-    .btn.danger{background:#271015;border:1px solid #622330;color:#ff8794}
+    .btn.danger{background:#1c1028;border:1px solid #592078;color:#ff8794}
     .btn:disabled{opacity:.55;cursor:wait}
     .list{display:grid;gap:9px;margin-top:16px}
     .list-item{display:flex;justify-content:space-between;align-items:center;gap:15px;background:#0a0a0b;border:1px solid #29272c;border-radius:8px;padding:13px}
@@ -114,7 +114,7 @@
 <body>
   <div class="shell">
     <aside class="sidebar" id="sidebar">
-      <a class="brand" href="/#home">VAN<span>DAL</span> / ADMIN</a>
+      <a class="brand" href="/#home">RAW <span>EU 5X</span> / ADMIN</a>
       <div class="nav-label">DASHBOARD</div>
       <nav class="side-nav" aria-label="Admin sections">
         <button class="selected" data-tab="home"><span class="icon">⌂</span>Home</button>
@@ -124,23 +124,23 @@
         <button data-tab="discord"><span class="icon">◉</span>Discord</button>
         <button data-tab="clans"><span class="icon">♟</span>Clans</button>
       </nav>
-      <div class="sidebar-bottom">Signed in through Discord.<br><a href="/#home">Return to VANDAL website →</a></div>
+      <div class="sidebar-bottom">Signed in through Discord.<br><a href="/#home">Return to RAW EU 5X website →</a></div>
     </aside>
     <div class="main">
       <header class="topbar">
         <div class="top-actions">
           <button class="mobile-menu" id="mobile-menu" aria-label="Open dashboard menu" aria-expanded="false">☰</button>
-          <span class="top-title">VANDAL COMMUNITY CONTROL PANEL</span>
+          <span class="top-title">RAW EU 5X COMMUNITY CONTROL PANEL</span>
         </div>
         <div class="top-actions"><span class="profile" id="profile">Verifying Discord access…</span><a class="back" href="/#home">← Website</a></div>
       </header>
       <main class="content">
         <section class="view active" data-view="home">
           <div class="eyebrow">OVERVIEW</div>
-          <div class="heading-row"><div><h1>Welcome, <span id="welcome-name">Discord user</span> to VANDAL Admin Dashboard</h1><p class="lead">Live status for the website, configured game servers, and Discord community.</p></div></div>
+          <div class="heading-row"><div><h1>Welcome, <span id="welcome-name">Discord user</span> to RAW EU 5X Admin Dashboard</h1><p class="lead">Live status for the website, configured game servers, and Discord community.</p></div></div>
           <div class="cards">
             <article class="card"><span>Admin access</span><strong class="good" id="admin-access">Verified</strong></article>
-            <article class="card"><span>Discord server</span><strong id="guild-name">VANDAL</strong></article>
+            <article class="card"><span>Discord server</span><strong id="guild-name">RAW EU 5X</strong></article>
             <article class="card"><span>Store products</span><strong id="product-count">—</strong></article>
             <article class="card"><span>Discord members</span><strong id="member-count">—</strong></article>
             <article class="card"><span>Staff with dashboard access</span><strong id="staff-count">—</strong></article>
@@ -208,7 +208,7 @@
             <form id="server-form">
               <input type="hidden" name="id">
               <div class="form-grid three">
-                <div class="field-wrap"><label for="server-name">Website server name</label><input class="field" id="server-name" name="name" maxlength="80" placeholder="VANDAL EU 2X" required></div>
+                <div class="field-wrap"><label for="server-name">Website server name</label><input class="field" id="server-name" name="name" maxlength="80" placeholder="RAW EU 5X EU 2X" required></div>
                 <div class="field-wrap"><label for="server-region">Region</label><input class="field" id="server-region" name="region" maxlength="40" placeholder="EU"></div>
                 <div class="field-wrap"><label for="server-host">RCON hostname or IP</label><input class="field" id="server-host" name="host" maxlength="253" placeholder="server.example.com" required></div>
                 <div class="field-wrap"><label for="server-port">RCON port</label><input class="field" id="server-port" name="port" type="number" min="1" max="65535" placeholder="28016" required></div>

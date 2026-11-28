@@ -1,4 +1,4 @@
-# VANDAL Website — Discord login + Admin dashboard
+# RAW EU 5X Website — Discord login + Admin dashboard
 
 This build adds a Node/Express backend to the VANDAL site. Discord sign-in uses OAuth2, and admin access is checked server-side against the VANDAL Discord guild and role IDs supplied for this project.
 
@@ -43,7 +43,7 @@ Requires Node.js 20+. Run `npm install` then set the environment variables and r
 
 ## Notes
 
-- The public pages and VANDAL styling/banner are retained.
+- The public pages and RAW EU 5X styling/banner are retained.
 - The public server cards are generated from servers configured in the admin dashboard and show live player count, capacity, and queue when the configured WebRCON server reports those fields.
 - The leaderboard is a visual placeholder and does not pull Saturn player statistics.
 - Discord OAuth login sends every account back to the public homepage. Users with the configured admin role can open the role-gated dashboard from the account menu.

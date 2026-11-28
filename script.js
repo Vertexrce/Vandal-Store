@@ -220,7 +220,7 @@ async function loadManagedProducts(){
         const card=document.createElement('article');card.className='product-card';
         card.dataset.monthlyPrice=product.monthlyPrice||'';card.dataset.lifetimePrice=product.lifetimePrice||product.price||'';
         const title=document.createElement('h3');title.textContent=product.name;
-        const description=document.createElement('p');description.textContent=product.description||'Available from the VANDAL store.';
+        const description=document.createElement('p');description.textContent=product.description||'Available from the RAW EU 5X store.';
         card.append(title,description);
         if(product.contents||product.contentFile){
           const view=document.createElement('button');view.type='button';view.className='contents-button';view.textContent='◉  View Contents';view.dataset.title=product.name;view.dataset.contents=product.contents||'';
@@ -287,8 +287,8 @@ document.querySelectorAll('[data-modal]').forEach(button=>button.addEventListene
     document.querySelector('#modal-footnote').textContent='Gamertag linking is saved to your Discord account.';
     note.textContent='';
   } else {
-    modalTitle.textContent='VANDAL ACCOUNT';
-    modalCopy.textContent='Sign in securely with Discord to access your VANDAL profile.';
+    modalTitle.textContent='RAW EU 5X ACCOUNT';
+    modalCopy.textContent='Sign in securely with Discord to access your RAW EU 5X profile.';
     form.classList.add('hidden'); login.classList.remove('hidden');
   }
   if(!modal.open)modal.showModal();

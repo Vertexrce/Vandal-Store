@@ -445,7 +445,7 @@ function renderHomeServers(servers) {
 
 async function loadOverview(force = false) {
   const overview = await api(`/api/admin/overview${force ? '?refresh=1' : ''}`);
-  $('#guild-name').textContent = overview.guildName || 'VANDAL';
+  $('#guild-name').textContent = overview.guildName || 'RAW EU 5X';
   $('#product-count').textContent = formatCount(overview.productsCount);
   $('#member-count').textContent = formatCount(overview.memberCount);
   $('#staff-count').textContent = formatCount(overview.staffCount);
